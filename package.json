@@ -418,7 +418,7 @@
     "@react-native/codegen": "0.86.2",
     "@react-native/babel-plugin-codegen": "0.86.2",
     "@react-native/babel-preset": "0.86.2",
-    "react-router": "8.3.0"
+    "react-router": "8.5.1"
   },
   "lint-staged": {
     "*.{ts,tsx,js,mjs,cjs}": [
