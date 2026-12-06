@@ -286,7 +286,7 @@
       "js-yaml": "4.3.2"
     },
     "nanoid": "3.3.18",
-    "dompurify": "3.4.17",
+    "dompurify": "3.4.18",
     "image-size": "file:vendor/image-size",
     "brace-expansion@1": "1.1.21",
     "brace-expansion@2": "2.1.7",
