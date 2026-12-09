@@ -271,6 +271,7 @@
     "@babel/plugin-transform-modules-systemjs": "7.29.4",
     "asynckit": "0.4.0",
     "combined-stream": "1.0.8",
+    "cross-spawn": "7.1.1",
     "es-set-tostringtag": "2.1.0",
     "node-forge": "1.4.3",
     "postcss": "^8.5.18",
@@ -417,6 +418,7 @@
     "react-native": "0.86.0",
     "@react-native/codegen": "0.86.2",
     "@react-native/babel-plugin-codegen": "0.86.2",
+    "@react-native/babel-preset": "0.86.2",
     "@react-native/babel-preset": "0.86.2",
     "react-router": "8.3.0"
   },
